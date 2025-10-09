@@ -62,13 +62,13 @@
 }
 
 .list_elem:hover {
-  background-color: #f0f0f0;
+	background-color: #f0f0f0;
 }
 
 .selected {
-  background-color: #cce5ff;
-  font-weight: bold;
-  border-radius: 5px;
+	background-color: #cce5ff;
+	font-weight: bold;
+	border-radius: 5px;
 }
 
 .block_main {
@@ -84,9 +84,9 @@
 
 .converter_block {
 	background: #1ee5e8;
-background: linear-gradient(337deg, rgba(30, 229, 232, 1) 0%, rgba(253, 187, 45, 1) 100%);
-padding: 30px;
-margin: 15px;
+	background: linear-gradient(337deg, rgba(30, 229, 232, 1) 0%, rgba(253, 187, 45, 1) 100%);
+	padding: 30px;
+	margin: 15px;
 }
 
 .converter_list {
@@ -99,13 +99,13 @@ margin: 15px;
 }
 
 .block_1 {
-		display: flex;
-		justify-content: space-around;
-		padding: 10px;
+	display: flex;
+	justify-content: space-around;
+	padding: 10px;
 }
 
 .list_elem1 {
-   cursor: pointer;
+	cursor: pointer;
 	list-style: none;
 	margin-right: 5px;
 	margin-left: 5px;
@@ -120,15 +120,15 @@ margin: 15px;
 
 .block_2 {
 	justify-content: center;
-		align-items: center;
+	align-items: center;
 	text-align: center;
 }
 
 .active {
-  background-color: #007bff;
-  color: white;
-  border-radius: 5px;
-  font-weight: bold;
+	background-color: #007bff;
+	color: white;
+	border-radius: 5px;
+	font-weight: bold;
 }
 
 .total {
