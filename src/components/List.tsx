@@ -1,6 +1,13 @@
 import classNames from 'classnames'
+import { ValuteM } from "../type"
 
-export const List = ({ valute, setSelectedValute, selectedValute }) => {
+interface ListProps {
+  selectedValute: ValuteM | null;
+  setSelectedValute: React.Dispatch<React.SetStateAction<ValuteM | null>>;
+  valute: ValuteM[];
+}
+
+export const List = ({ valute, setSelectedValute, selectedValute }: ListProps) => {
 	return (
 		<div className="list_block">
 			<h1>Относительно рубля</h1>
